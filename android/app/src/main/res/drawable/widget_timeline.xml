@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+ <item android:width="1dp" android:gravity="center_horizontal"><shape><solid android:color="@color/widget_rail"/></shape></item>
+ <item android:width="6dp" android:height="6dp" android:top="7dp" android:gravity="top|center_horizontal"><shape android:shape="oval"><solid android:color="@color/widget_accent"/></shape></item>
+</layer-list>

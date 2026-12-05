@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ddl_widget_header"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical">
+    <TextView android:id="@+id/ddl_widget_heading" style="@style/DdlWidgetText.Strong"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:textSize="16sp" android:text="@string/ddl_widget_heading" />
+    <TextView android:id="@+id/ddl_widget_count" style="@style/DdlWidgetText"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="8dp" android:textSize="13sp" android:visibility="gone" />
+</LinearLayout>

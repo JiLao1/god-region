@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ddl_widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/ddl_widget_background"
+    android:padding="17dp">
+    <include layout="@layout/ddl_widget_header" />
+    <LinearLayout android:id="@+id/ddl_widget_body"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="13dp" android:orientation="vertical" android:visibility="gone">
+        <TextView android:id="@+id/ddl_widget_date" style="@style/DdlWidgetText.Date"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="43sp" />
+        <include layout="@layout/ddl_widget_status" />
+        <TextView android:id="@+id/ddl_widget_title" style="@style/DdlWidgetText.Strong"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="20sp" android:maxLines="2" />
+        <TextView android:id="@+id/ddl_widget_course" style="@style/DdlWidgetText"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="3dp" android:textSize="14sp" />
+    </LinearLayout>
+    <TextView android:id="@+id/ddl_widget_divider"
+        android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginTop="12dp" android:layout_marginBottom="5dp"
+        android:background="@color/widget_line" android:visibility="gone" android:importantForAccessibility="no" />
+    <FrameLayout android:id="@+id/ddl_widget_agenda_group"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:visibility="gone">
+        <TextView android:id="@+id/ddl_widget_rail"
+            android:layout_width="1dp" android:layout_height="match_parent"
+            android:layout_marginStart="110dp" android:layout_marginVertical="12dp"
+            android:background="@color/widget_rail" android:importantForAccessibility="no" />
+        <LinearLayout android:id="@+id/ddl_widget_agenda"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical" />
+    </FrameLayout>
+    <TextView android:id="@+id/ddl_widget_empty" style="@style/DdlWidgetText"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:gravity="center_vertical" android:maxLines="2" android:text="@string/ddl_widget_loading" />
+</LinearLayout>

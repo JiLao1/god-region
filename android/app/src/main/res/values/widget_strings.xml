@@ -1,0 +1,13 @@
+<resources>
+    <string name="widget_schedule_label">课表 · 2×2</string>
+    <string name="widget_schedule_description">日期、学期周数和本人下一节课</string>
+    <string name="widget_initial_date">课表</string>
+    <string name="widget_initial_week"></string>
+    <string name="widget_initial_caption">本人课表</string>
+    <string name="widget_initial_title">正在加载</string>
+    <string name="widget_initial_time">点击打开课表</string>
+    <string name="widget_initial_location"></string>
+    <string name="widget_refresh_description">刷新课表小组件</string>
+    <string name="widget_schedule_wide_label">课表 · 4×2</string>
+    <string name="widget_schedule_large_label">课表 · 4×4</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Only the update cache is shared, and only through the FileProvider authority
+  declared in the manifest. Exposing a broader path (or an external directory)
+  would let a crafted intent read files this app never meant to hand out.
+-->
+<paths>
+    <cache-path name="updates" path="updates/"/>
+</paths>

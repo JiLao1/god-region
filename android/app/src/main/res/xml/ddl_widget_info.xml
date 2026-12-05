@@ -1,0 +1,7 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp" android:minHeight="110dp"
+    android:targetCellWidth="2" android:targetCellHeight="2"
+    android:resizeMode="none" android:updatePeriodMillis="0"
+    android:initialLayout="@layout/ddl_widget_small"
+    android:previewImage="@drawable/ddl_widget_small_preview"
+    android:description="@string/ddl_widget_description" android:widgetCategory="home_screen" />

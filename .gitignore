@@ -1,0 +1,43 @@
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+
+# Go
+server/god-region-api
+*.test
+
+# 运行时数据（绝不入库）
+#
+# 这几条必须锚定到目录：不加前导斜杠的 `data/` 会连
+# android/app/src/main/java/app/godregion/mobile/data/（客户端的数据层源码）
+# 和 android/app/src/test/java/app/godregion/mobile/data/（对应的测试）一起忽略，
+# 提交出来的仓库会缺整个数据层，而且本地看着一切正常。
+/data/
+/server/data/
+/uploads/
+/server/uploads/
+/backups/
+/server/backups/
+*.db
+*.db-wal
+*.db-shm
+
+# 凭证与密钥（绝不入库）
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+*.env
+
+# 系统
+.DS_Store

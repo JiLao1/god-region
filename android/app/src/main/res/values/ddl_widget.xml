@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ddl_widget_label">我的 DDL · 2×2</string>
+    <string name="ddl_widget_wide_label">我的 DDL · 4×2</string>
+    <string name="ddl_widget_large_label">我的 DDL · 4×4</string>
+    <string name="ddl_widget_description">查看分配给我的待完成作业和截止日期</string>
+    <string name="ddl_widget_heading">我的 DDL</string>
+    <string name="ddl_widget_today_time">今日 · %1$s</string>
+    <string name="ddl_widget_upcoming_time">%1$s 截止</string>
+    <string name="ddl_widget_overdue_time">已截止 · %1$s</string>
+    <string name="ddl_widget_count">%1$d 项待完成</string>
+    <string name="ddl_widget_loading">正在同步作业</string>
+    <string name="ddl_widget_empty">暂无待完成的 DDL</string>
+    <string name="ddl_widget_signed_out">登录后查看我的 DDL</string>
+    <string name="ddl_widget_overdue_course">已截止 · %1$s</string>
+    <string name="ddl_widget_task_description">%1$s，%2$s，%3$s，%4$s</string>
+    <color name="ddl_widget_due">#A44220</color>
+    <color name="ddl_widget_border">#E4EBF5</color>
+
+    <style name="DdlWidgetText">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:fallbackLineSpacing" tools:targetApi="28">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/widget_muted</item>
+    </style>
+    <style name="DdlWidgetText.Strong">
+        <item name="android:textColor">@color/widget_ink</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="DdlWidgetText.Date">
+        <item name="android:textColor">@color/widget_accent</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+</resources>
